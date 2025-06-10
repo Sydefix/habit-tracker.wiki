@@ -41,13 +41,14 @@ The project's dependencies are listed in the `pyproject.toml` file following mod
 ```bash
 pip install -e ".[dev]"
 ```
-    This will install `SQLAlchemy`, `click`, and `pytest`.
+
+This will install `SQLAlchemy`, `click`, and `pytest`.
 
 *   **Production environment**
 ```bash
 pip install -e .
 ```
-    This will install `SQLAlchemy` and `click`, but it will not install `pytest` and its dependencies.
+This will install `SQLAlchemy` and `click`, but it will not install `pytest` and its dependencies.
 
 **4. Verify the Installation**
     
