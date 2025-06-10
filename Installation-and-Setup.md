@@ -11,10 +11,10 @@ Follow these steps to get the Habit Tracker CLI running on your system.
 **1. Clone the Repository**
 
 Open your terminal and clone the repository.
-```bash
-git clone https://github.com/Sydefix/habit-tracker.git
-cd habit-tracker
-```
+    ```bash
+    git clone https://github.com/Sydefix/habit-tracker.git
+    cd habit-tracker
+    ```
 
 **2. Create and Activate a Virtual Environment**
 
