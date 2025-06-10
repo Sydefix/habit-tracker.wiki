@@ -50,7 +50,7 @@ The project's dependencies are listed in the `pyproject.toml` file following mod
 
 **4. Verify the Installation**
     
-You can verify that the application is set up correctly by running the main script with the `--help` flag. This will also create your initial `production_habits.db` file.
+You can verify that the application is set up correctly by running the main script with the `habit --help` flag. This will also create your initial `production_habits.db` file.
 
 You should see a list of available commands. Congratulations, you are ready to start tracking your habits!
 
