@@ -1,4 +1,4 @@
-# Installation and Setup
+
 
 Follow these steps to get the Habit Tracker CLI running on your system.
 
