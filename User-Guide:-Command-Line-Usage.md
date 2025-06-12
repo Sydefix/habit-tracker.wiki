@@ -1,4 +1,4 @@
-# User Guide: Command-Line Usage
+
 
 This guide provides a complete reference for all commands available in the Habit Tracker CLI. All commands are run from your terminal using `habit <command>`.
 
