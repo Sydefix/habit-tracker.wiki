@@ -1,5 +1,4 @@
 ## Navigation
----
 ###   **[[Installation and Setup]]**
 ###   **[[User Guide: Command-Line Usage]]**
 ###   **[[Using the Demo Environment]]**
