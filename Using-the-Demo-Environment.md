@@ -36,7 +36,7 @@ habit demo checkoff "Weekly Review"
 
 ### 3. Reset the Demo Environment
 
-If you want to start over with a fresh set of fixtures, you can reset the environment. This command simply deletes the `demo_habits.db` file.
+If you want to start over with a fresh set of fixtures, you can reset the environment. This command simply deletes the `demo_habits.db` file. If you do so, you will have a new set of completion timestamps. it will also be different from the previous one because it is loaded in a dynamic way.
 
 ```bash
 habit demo reset
