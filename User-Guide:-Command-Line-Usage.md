@@ -57,7 +57,8 @@ Marks a habit as completed for the current time.
 
 **Syntax:**
 ```bash
-habit checkoff <IDENTIFIER>```
+habit checkoff <IDENTIFIER>
+```
 
 **Example:**
 ```bash
