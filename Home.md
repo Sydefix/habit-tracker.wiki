@@ -24,3 +24,4 @@ To get started, please explore the pages of this wiki:
 *   **[[User Guide: Command-Line Usage]]**: A complete reference for all available commands and their options.
 *   **[[Using the Demo Environment]]**: Learn how to use the safe, sandboxed demo mode.
 *   **[[Developer Guide & Project Architecture]]**: For contributors or anyone interested in the technical details of the project.
+*   **[[API Reference]]**: This reference manual details functions and classes describing what they are and what they do.
