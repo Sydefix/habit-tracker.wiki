@@ -1,4 +1,4 @@
-# Using the Demo Environment
+
 
 The Habit Tracker CLI includes a safe "demo" mode that uses a separate database (`demo_habits.db`). This allows you to explore all features of the application with a rich set of pre-loaded data without affecting your personal habit data.
 
